@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>벌칙 걸고, 응원하고, 소리 지르는 20초짜리 동물 경주</b><br>
-  <img src="https://img.shields.io/badge/version-6.1.1-4C9A2A" alt="version 6.1.1">
+  <img src="https://img.shields.io/badge/version-6.1.2-4C9A2A" alt="version 6.1.2">
   <img src="https://img.shields.io/badge/platform-Android-3DDC84" alt="Android">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF" alt="Kotlin Compose">
   <img src="https://img.shields.io/badge/%EA%B3%B5%EC%A0%95%EC%84%B1-%CF%87%C2%B2%20%EA%B2%80%EC%A6%9D-0969DA" alt="공정성 검증">
@@ -135,6 +135,9 @@
 
 <details>
 <summary><b>📋 전체 패치노트</b> (버전별 자세히)</summary>
+
+### 6.1.2 — 오래된 라이브러리 정리
+- 광고 SDK가 함께 가져오던 `androidx.fragment` 1.1.0을 1.8.5로 올림 (Play Console "앱에서 오래된 SDK 버전 사용" 경고)
 
 ### 6.1.1 — 정식 출시용 광고 ID
 - `res/values/ads.xml`을 실제 AdMob 앱·배너·전면 광고 ID로 (release 빌드)

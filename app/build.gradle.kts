@@ -23,8 +23,8 @@ android {
         applicationId = "com.animalrace.android"
         minSdk = 24
         targetSdk = 36
-        versionCode = 102
-        versionName = "6.1.1"
+        versionCode = 103
+        versionName = "6.1.2"
     }
 
     signingConfigs {
@@ -74,6 +74,8 @@ dependencies {
     // 광고 (6.0): AdMob + 개인정보 동의 창(UMP)
     implementation("com.google.android.gms:play-services-ads:23.6.0")
     implementation("com.google.android.ump:user-messaging-platform:3.1.0")
+    // 광고 SDK가 끌고 오는 오래된 fragment 1.1.0을 최신으로 (6.1.2, Play Console "오래된 SDK" 경고)
+    implementation("androidx.fragment:fragment:1.8.5")
 
     testImplementation("junit:junit:4.13.2")
 }
