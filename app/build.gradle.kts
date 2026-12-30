@@ -23,8 +23,8 @@ android {
         applicationId = "com.animalrace.android"
         minSdk = 24
         targetSdk = 36
-        versionCode = 103
-        versionName = "6.1.2"
+        versionCode = 104
+        versionName = "6.1.3"
     }
 
     signingConfigs {
